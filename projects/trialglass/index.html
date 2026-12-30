@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trialglass</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="split"><h2>∿ &nbsp;Trialglass</h2><button id="download">Save assumptions ↓</button></header>
+<main>
+<div class="intro split"><h1>Where might it land?</h1><small>FORECAST LAB &nbsp; / &nbsp; SYNTHETIC DATA</small></div>
+<div class="work">
+<section><div class="split"><h3>Predicted effect</h3><button id="view">See quantiles</button></div>
+<div id="plot" aria-live="polite"></div></section>
+<aside><h3>Evidence</h3><p>Enter estimate and standard error, one pair per line. Use percentage points throughout.</p>
+<textarea id="studies" aria-label="Comparable estimates" rows="4">3.2, 1.4
+-1.1, 3.1
+2.6, 0.8
+4.7, 1.8</textarea>
+<label>Between-study spread <output id="tv"></output><input id="tau" type="range" min="0" max="5" step=".1" value="1"></label>
+<label>New trial standard error <output id="nv"></output><input id="noise" type="range" min=".1" max="6" step=".1" value=".8"></label>
+<button id="reset">Restore example</button></aside>
+</div></main><footer class="split"><span>Prior centered on zero with a 3-point standard deviation</span><span>Normal model · independent studies</span></footer>
+</body></html>

@@ -1,0 +1,41 @@
+@font-face{font-family:Athlete;src:url(assets/barlow-condensed-latin-800-normal.woff2);font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/inter-latin-wght-normal.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Mono;src:url(assets/ibm-plex-mono-latin-500-normal.woff2);font-weight:500;font-display:swap}
+:root{--paper:#f7f6ee;--ink:#112e37;--line:#bbcac3;--hi:#0e635d;--on:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:500 16px/1.5 Inter,system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.04;letter-spacing:-.052em}
+button,input,textarea,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;min-width:0;max-width:100%;padding:10px 14px}
+button{cursor:pointer;font-weight:680}
+button:hover{box-shadow:inset 0 0 0 2px currentColor}
+button.primary{background:var(--hi);color:var(--on);border-color:transparent}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #5085ee;outline-offset:3px}
+textarea{resize:vertical;width:100%}
+small,.mono{font:500 13px/1.45 Mono,monospace;letter-spacing:.045em}
+.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.split{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+main,header,footer{width:min(1320px,90%);margin:auto}
+main>*{min-width:0}
+header{padding:26px 0;border-bottom:1px solid var(--line)}
+footer{margin-top:38px;padding:22px 0;border-top:1px solid var(--line);font-size:14px}
+svg{max-width:100%;display:block}
+[hidden]{display:none!important}
+@media(max-width:750px){body{font-size:15px}header{padding:16px 0}button,input{font-size:14px;padding:10px}.mono,small{font-size:12px}footer{margin-top:20px}}
+.intro{margin:48px 0 35px;align-items:end}
+h1{font:normal clamp(46px,5vw,84px)/1 Georgia;letter-spacing:-.06em}
+.work{display:grid;grid-template-columns:1.75fr 1fr;gap:5%}
+section{background:#102f37;color:#fff;padding:38px;border-radius:16px;min-width:0}
+h3{font-size:26px}
+section button{font-size:14px;color:#cdf7d6}
+aside{padding:8px 0}
+aside p{margin:14px 0}
+textarea{font:18px/1.55 Mono;background:white}
+label{display:block;margin:20px 0}
+input{display:block;width:100%;padding:0;margin-top:12px;accent-color:var(--hi)}
+output{float:right;font-weight:800}
+.big{font:76px Georgia;color:#b6f8c2;margin:24px 0 0}
+#plot svg{margin:16px 0;width:100%}
+.row{padding:11px 0;border-bottom:1px solid #42656e;font:16px Mono}
+@media(max-width:800px){.work{display:block}.intro{margin:18px 0}.intro small{display:none}section{padding:20px}aside{margin-top:20px}h3{font-size:20px}.big{font-size:58px}section button{padding:8px;font-size:13px}}
